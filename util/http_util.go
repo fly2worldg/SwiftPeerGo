@@ -33,10 +33,6 @@ func HttpTo(url string, ua string) dto.ResponseDto {
 	}
 	fmt.Println(data)
 
-	//body, _ := io.ReadAll(resp.Body)
-	//fmt.Println("body--->", string(body))
-	//return string(body)
-
 	return data
 }
 
